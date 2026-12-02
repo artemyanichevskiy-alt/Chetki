@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "prayerbeads",
+  "version": "${version}",
+  "name": "Prayer Beads (Чётки)",
+  "description": "Янтарные чётки: зажми ПКМ с чётками в руке - и они закрутятся.",
+  "authors": ["you"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.prayerbeads.PrayerBeadsMod"],
+    "client": ["com.prayerbeads.PrayerBeadsClient"]
+  },
+  "mixins": ["prayerbeads.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

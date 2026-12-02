@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:string" },
+    { "item": "minecraft:honeycomb" },
+    { "item": "minecraft:honeycomb" },
+    { "item": "minecraft:honeycomb" }
+  ],
+  "result": { "item": "prayerbeads:prayer_beads" }
+}
